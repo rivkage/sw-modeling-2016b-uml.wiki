@@ -1,4 +1,3 @@
-## Actor/Stakeholder Table
 
  Actor/Stakeholder |Targets 
 ------|--------
