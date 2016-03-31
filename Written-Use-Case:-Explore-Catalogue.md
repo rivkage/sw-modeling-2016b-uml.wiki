@@ -10,6 +10,8 @@
 
 -	Company: Wants to satisfy user interests.
 
+**Preconditions:** None
+
 **Basic flow:**
 
 1.	User opens a web browser, gives the URL for the ‘e-store’ website in and clicks on ‘Go’ button.
@@ -28,7 +30,7 @@
 
 8.	System displays ‘Item Screen’ for the item chosen in Step 7, including a photo if one is available and an ‘Add to Cart’ link.
 
-**Extensions (Alternate Flow):**
+**Alternate Flow:**
 
 3a. User navigates to category page of a particular type of product by clicking on any product in the image map located in the center of the page.
 
